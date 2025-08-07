@@ -1,0 +1,116 @@
+
+.navbar{
+    background-color: rgba(50, 46, 65, 1);
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-logo img{
+    width: 101px;
+height: 36px;;
+}
+.nav-link{
+    display: flex;
+text-decoration: none;
+list-style: none;
+gap: 15px;
+}
+.link{
+    text-decoration: none;
+    list-style: none;
+    color: white;
+}
+.link:hover{
+    color: rgb(196, 108, 8);  
+    background-color:rgba(255, 255, 255, 1);
+}
+.krasofka{
+    background-image: rgba(255, 255, 255, 1);
+}
+.nike{
+    background-image: url(./img/nike.jpg);
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 700px;
+}
+
+.image .p1{
+    font-family: Roboto;
+font-size: 50px;
+font-weight: 700;
+color: rgba(255, 255, 255, 1);
+text-align: center;
+}
+.image .p2{
+    font-family: Roboto;
+font-size: 18px;
+font-weight: 400;
+color: rgba(255, 255, 255, 1);
+}
+.krasofka{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.image{
+    margin-top: 200px;  
+}
+.Review{
+    margin-left: 150px;
+}
+.sport{
+    display: flex;
+    gap: 150px;
+}
+.tugash{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    background-color: rgba(50, 46, 65, 1);
+    list-style: none;
+}
+.end{
+    display: flex;
+    justify-content: space-between;
+
+}
+.inputli{
+    flex-direction: column;
+    gap: 20px;
+}
+.email{
+    margin-top: 15px;
+}
+.inputli .text{
+    display: flex;
+    height: 50px;
+    width: 50px;
+    margin-top: 5px;
+}
+.submit{
+    display: flex;
+    color: rgba(84, 66, 148, 1) ;
+    margin-top: 15px;
+}
+.nav-link1{
+    list-style: none;
+    margin-right: 100px;
+    margin-left: 200px;
+    gap: 15px;
+}
+.non{
+    text-decoration: none;
+    margin-right: 700px;
+    list-style: none;
+}
+.linkc{
+    text-decoration: none;
+    list-style: none;
+    color: rgba(255, 255, 255, 1);
+}
+.linkc:hover{
+    color: rgb(196, 108, 8); 
+}
